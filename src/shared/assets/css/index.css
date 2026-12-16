@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme static {
+  --color-primary: #1B3C53;
+  --color-secondary: #234C6A;
+  --color-accent: #456882;
+  --color-surface: #D2C1B6;
+  --color-game-gold: #F4C95D;
+  --color-game-ink: #102A43;
+}
